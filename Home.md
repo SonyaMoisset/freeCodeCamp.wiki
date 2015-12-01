@@ -23,7 +23,7 @@ This wiki will include all the exercises I've done on Free Code Camp and the sol
 5. Waypoint: Learn What to Do If You Get Stuck
 
 ## **HTML and CSS**
-1. Waypoint: Say Hello to HTML Elements
+1. [Waypoint: Say Hello to HTML Elements](https://github.com/SonyaMoisset/FreeCodeCamp/wiki/Say-Hello-to-HTML-Elements)
 2. Waypoint: Headline with the h2 Element
 3. Waypoint: Inform with the Paragraph Element
 4. Waypoint: Uncomment HTML
