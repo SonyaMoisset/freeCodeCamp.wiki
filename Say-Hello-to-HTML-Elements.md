@@ -8,7 +8,7 @@ You can extend HTML tags with attributes, which provide additional information a
 An HTML is normally saved with an .htm or .html extension, is served by a web server, and can be rendered by any Web browser.
 
 ## Exercice
-Change the h1 element's text to say "Hello World" instead of "Hello"
+Your h1 element should have the text "Hello World".<br>
 `<h1>Hello</h1>`
 
 ## Solution
